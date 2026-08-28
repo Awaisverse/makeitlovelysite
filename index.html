@@ -1,0 +1,820 @@
+<title>Make It Lovely Southall</title>
+<meta name="description" content="Asian bridal makeup and hair in Southall. A ladies-only salon on Lady Margaret Road, led by Lovely Vaid. Anand Karaj, Nikkah, Mehndi and reception looks. Trials available.">
+<meta name="theme-color" content="#AB8C52">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Make It Lovely">
+<meta property="og:title" content="Make It Lovely — Bridal Makeup, Southall">
+<meta property="og:description" content="Asian bridal hair and makeup from a ladies-only salon on Lady Margaret Road. Anand Karaj, Nikkah, Mehndi and reception looks. Early starts, no surcharge.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Make It Lovely — Bridal Makeup, Southall">
+<meta name="twitter:description" content="Asian bridal hair and makeup from a ladies-only salon on Lady Margaret Road. Early starts, no surcharge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Manrope:wght@400;500;600;700&display=swap">
+
+<style>
+/* ============================================================
+   DESIGN SYSTEM — Make It Lovely
+   Ground 85% warm neutral · Ink 10% · Antique gold 5%
+   Colour comes from photography, never the UI.
+   ============================================================ */
+:root{
+  --ivory:#F7F3EE; --oyster:#F1EBE4; --card:#FFFFFF; --shell:#EDE4DA;
+  --ink:#1E1A17; --body:#5A4F47; --faint:#9A8D82;
+  --gold:#AB8C52; --gold-lt:#C9A961; --gold-wash:#F3EBDC;
+  --oxblood:#6B2B2F; --rose:#D8B4A8;
+  --line:#E4D9CC; --line-soft:#EFE7DC;
+  --ok:#3E6B52;
+  --on-dark:#F7F3EE;
+  --sh:0 1px 2px rgba(30,26,23,.04),0 8px 28px rgba(30,26,23,.06);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --ivory:#141110; --oyster:#1B1715; --card:#1F1B18; --shell:#241E1A;
+  --ink:#F4EDE5; --body:#BFB2A6; --faint:#8B7D72;
+  --gold:#C9A961; --gold-lt:#DCC189; --gold-wash:#2A2118;
+  --oxblood:#C98A8E; --rose:#D8B4A8;
+  --line:#2E2722; --line-soft:#251F1B;
+  --ok:#7FBF9B;
+  --on-dark:#141110;
+  --sh:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.35);
+}}
+:root[data-theme="dark"]{
+  --ivory:#141110; --oyster:#1B1715; --card:#1F1B18; --shell:#241E1A;
+  --ink:#F4EDE5; --body:#BFB2A6; --faint:#8B7D72;
+  --gold:#C9A961; --gold-lt:#DCC189; --gold-wash:#2A2118;
+  --oxblood:#C98A8E; --rose:#D8B4A8;
+  --line:#2E2722; --line-soft:#251F1B;
+  --ok:#7FBF9B;
+  --on-dark:#141110;
+  --sh:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.35);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--body);
+  font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-size:16.5px;line-height:1.68;-webkit-font-smoothing:antialiased;
+  padding-bottom:70px;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;
+  color:var(--ink);text-wrap:balance;margin:0;letter-spacing:.005em}
+p{margin:0 0 15px;max-width:62ch}
+img{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.narrow{max-width:720px;margin:0 auto;padding:0 24px}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);margin:0 0 14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--ivory) 88%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;transition:border-color .3s,padding .3s}
+.hdr.stuck{border-bottom-color:var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding-top:16px;padding-bottom:16px;transition:padding .3s var(--ease)}
+.hdr.stuck .wrap{padding-top:11px;padding-bottom:11px}
+.brand{font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:400;color:var(--ink);
+  text-decoration:none;letter-spacing:.02em;white-space:nowrap;line-height:1.1}
+.brand small{display:block;font-family:"Manrope",sans-serif;font-size:9px;font-weight:700;
+  letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-top:2px}
+.nav{display:none;gap:26px}
+.nav a{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--body);text-decoration:none;transition:color .2s;white-space:nowrap}
+.nav a:hover{color:var(--gold)}
+.hcall{display:none;align-items:center;gap:8px;font-size:13.5px;font-weight:700;
+  color:var(--ink);text-decoration:none;letter-spacing:.02em;white-space:nowrap}
+.hcall svg{width:15px;height:15px;color:var(--gold)}
+@media(min-width:900px){.nav{display:flex}.hcall{display:inline-flex}}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:15px 28px;font-family:"Manrope",sans-serif;font-size:12px;font-weight:700;
+  letter-spacing:.15em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;
+  cursor:pointer;transition:background .22s,color .22s,border-color .22s,transform .22s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.b-gold{background:var(--gold);color:var(--on-dark);border-color:var(--gold)}
+.b-gold:hover{background:var(--gold-lt);border-color:var(--gold-lt)}
+.b-line{background:transparent;color:var(--ink);border-color:var(--line)}
+.b-line:hover{border-color:var(--gold);color:var(--gold)}
+.b-ghost{background:transparent;color:var(--on-dark);border-color:rgba(247,243,238,.4)}
+.b-ghost:hover{border-color:var(--gold-lt);color:var(--gold-lt)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--oyster);overflow:hidden;
+  padding:76px 0 84px;border-bottom:1px solid var(--line-soft)}
+.hero-orn{position:absolute;right:-140px;top:50%;transform:translateY(-50%);
+  width:560px;height:560px;color:var(--gold);opacity:.13;pointer-events:none}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(44px,8.5vw,86px);line-height:1.02;margin:0 0 20px;max-width:11ch}
+.hero h1 em{font-style:italic;color:var(--gold);font-weight:300}
+.hero .sub{font-size:19px;max-width:44ch;margin-bottom:14px;color:var(--body)}
+.hero .place{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--faint);margin-bottom:30px}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ---------- trust strip ---------- */
+.trust{background:var(--card);border-bottom:1px solid var(--line-soft)}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+.ti{padding:26px 20px;text-align:center;border-right:1px solid var(--line-soft);
+  border-bottom:1px solid var(--line-soft)}
+.ti:nth-child(2n){border-right:0}
+.ti b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:400;
+  color:var(--gold);line-height:1;margin-bottom:7px;font-variant-numeric:tabular-nums}
+.ti span{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--faint);line-height:1.4;display:block}
+@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}
+  .ti{border-bottom:0}.ti:nth-child(2n){border-right:1px solid var(--line-soft)}
+  .ti:last-child{border-right:0}}
+
+/* ---------- sections ---------- */
+section{padding:82px 0}
+.sec-alt{background:var(--oyster)}
+.sec-dark{background:var(--oxblood)}
+.sec-dark .eyebrow{color:var(--gold-lt)}
+.sec-dark h2,.sec-dark h3{color:var(--on-dark)}
+.sec-dark p{color:rgba(247,243,238,.82)}
+:root[data-theme="dark"] .sec-dark{background:var(--shell)}
+:root[data-theme="dark"] .sec-dark h2,:root[data-theme="dark"] .sec-dark h3{color:var(--ink)}
+:root[data-theme="dark"] .sec-dark p{color:var(--body)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sec-dark{background:var(--shell)}
+  :root:not([data-theme="light"]) .sec-dark h2,
+  :root:not([data-theme="light"]) .sec-dark h3{color:var(--ink)}
+  :root:not([data-theme="light"]) .sec-dark p{color:var(--body)}}
+h2{font-size:clamp(32px,5.2vw,50px);line-height:1.1;margin:0 0 18px}
+h2 em{font-style:italic;color:var(--gold)}
+.lead{font-size:18.5px;max-width:56ch}
+.rule{width:44px;height:1px;background:var(--gold);margin:0 0 22px}
+
+/* ---------- meet ---------- */
+.meet{display:grid;gap:34px}
+.portrait{aspect-ratio:4/5;background:var(--shell);border:1px solid var(--line);
+  display:grid;place-items:center;position:relative;overflow:hidden}
+.portrait svg{width:56%;height:56%;color:var(--gold);opacity:.3}
+.portrait span{position:absolute;bottom:0;left:0;right:0;padding:14px;text-align:center;
+  font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+  background:linear-gradient(transparent,var(--shell) 60%)}
+.sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:30px;color:var(--gold);
+  margin-top:18px;display:block}
+@media(min-width:820px){.meet{grid-template-columns:0.85fr 1.15fr;gap:56px;align-items:center}}
+
+/* ---------- ceremonies ---------- */
+.cer{display:grid;gap:14px;margin-top:36px}
+.cc{background:var(--card);border:1px solid var(--line);padding:28px 26px;
+  transition:border-color .3s,transform .3s var(--ease),box-shadow .3s}
+.cc:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:var(--sh)}
+.cc h3{font-size:25px;margin-bottom:4px}
+.cc .tag{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);display:block;margin-bottom:12px}
+.cc p{font-size:15px;margin:0}
+/* Cards sit on their own light surface inside a dark band — re-assert token colours
+   so they never inherit the band's on-dark text. */
+.sec-dark .cc h3,.sec-dark .pc h3,.sec-dark .rv p{color:var(--ink)}
+.sec-dark .cc p,.sec-dark .pc p,.sec-dark .pc li{color:var(--body)}
+.sec-dark .cc .tag{color:var(--gold)}
+@media(min-width:700px){.cer{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.cer{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- services list ---------- */
+.svc{margin-top:30px;display:grid;gap:0}
+.scat{font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold);padding:26px 0 10px;border-bottom:1px solid var(--line)}
+.scat:first-child{padding-top:0}
+.s1{display:flex;justify-content:space-between;gap:20px;align-items:baseline;
+  padding:15px 0;border-bottom:1px solid var(--line-soft)}
+.s1 b{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:20px;color:var(--ink)}
+.s1 small{display:block;font-size:13.5px;color:var(--faint);margin-top:2px;
+  font-family:"Manrope",sans-serif}
+.s1 .pr{font-size:13px;font-weight:700;color:var(--gold);white-space:nowrap;letter-spacing:.04em}
+@media(min-width:800px){.svc{grid-template-columns:1fr 1fr;gap:0 56px}}
+
+/* ---------- gallery ---------- */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:34px}
+.gt{position:relative;aspect-ratio:3/4;background:var(--shell);overflow:hidden;
+  border:1px solid var(--line);display:grid;place-items:center;
+  transition:transform .4s var(--ease)}
+.gt:hover{transform:scale(1.015)}
+.gt svg{width:62%;height:62%;color:var(--gold);opacity:.26;transition:opacity .4s}
+.gt:hover svg{opacity:.4}
+.gt span{position:absolute;left:0;right:0;bottom:0;padding:12px 10px;text-align:center;
+  font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);
+  background:linear-gradient(transparent,var(--shell) 58%)}
+@media(min-width:640px){.gal{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){.gal{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- process ---------- */
+.proc{display:grid;gap:0;margin-top:38px;counter-reset:step}
+.pstep{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:26px 0;
+  border-top:1px solid var(--line)}
+.pstep:last-child{border-bottom:1px solid var(--line)}
+.pnum{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--gold);line-height:1;
+  font-variant-numeric:tabular-nums}
+.pstep h3{font-size:22px;margin-bottom:5px}
+.pstep p{font-size:15.5px;margin:0}
+
+/* ---------- why ---------- */
+.why{display:grid;gap:2px;margin-top:34px;background:var(--line-soft)}
+.wc{background:var(--card);padding:28px 26px}
+.wc .ic{width:26px;height:26px;color:var(--gold);margin-bottom:14px;display:block}
+.wc h3{font-size:20px;margin-bottom:7px}
+.wc p{font-size:15px;margin:0}
+@media(min-width:700px){.why{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.why{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- prices ---------- */
+.pk{display:grid;gap:2px;margin-top:34px;background:rgba(171,140,82,.35)}
+.pc{background:var(--card);padding:32px 28px;display:flex;flex-direction:column}
+.pc h3{font-size:26px;margin-bottom:6px}
+.pc .from{font-family:"Cormorant Garamond",serif;font-size:38px;color:var(--gold);
+  line-height:1;margin:12px 0 4px;font-variant-numeric:tabular-nums}
+.pc .from sup{font-size:16px;vertical-align:super;letter-spacing:.1em;
+  font-family:"Manrope",sans-serif;font-weight:600;color:var(--faint);margin-right:2px}
+.pc .per{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);margin-bottom:18px}
+.pc ul{list-style:none;padding:0;margin:0 0 22px;font-size:15px}
+.pc li{padding:7px 0 7px 24px;position:relative;border-bottom:1px solid var(--line-soft)}
+.pc li:before{content:"";position:absolute;left:0;top:15px;width:11px;height:1px;background:var(--gold)}
+.pc .btn{margin-top:auto;align-self:flex-start}
+.pnote{margin-top:26px;font-size:14.5px;color:var(--faint);max-width:64ch}
+@media(min-width:820px){.pk{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- reviews ---------- */
+.revs{display:grid;gap:2px;margin-top:34px;background:var(--line-soft)}
+.rv{background:var(--card);padding:30px 28px;display:flex;flex-direction:column}
+.stars{color:var(--gold);font-size:13px;letter-spacing:.28em;margin-bottom:14px}
+.rv p{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:300;line-height:1.5;
+  color:var(--ink);margin:0 0 18px;font-style:italic}
+.rv cite{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--faint);margin-top:auto}
+@media(min-width:860px){.revs{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- faq ---------- */
+.faq{margin-top:34px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;position:relative;
+  font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--ink);font-weight:400}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:6px;top:31px;width:11px;height:11px;
+  border-right:1px solid var(--gold);border-bottom:1px solid var(--gold);
+  transform:rotate(45deg);transition:transform .3s var(--ease)}
+details[open] summary:after{transform:rotate(225deg)}
+details p{padding:0 0 22px;font-size:15.5px;margin:0}
+
+/* ---------- form ---------- */
+.frm{display:grid;gap:16px;margin-top:32px}
+.frow{display:grid;gap:16px}
+@media(min-width:640px){.frow{grid-template-columns:1fr 1fr}}
+.frm label{display:flex;flex-direction:column;gap:7px;font-size:10.5px;font-weight:700;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.frm input,.frm select,.frm textarea{font-family:"Manrope",sans-serif;font-size:16px;
+  padding:14px 15px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  font-weight:400;letter-spacing:normal;text-transform:none;width:100%;border-radius:0;
+  transition:border-color .22s}
+.frm input:focus,.frm select:focus,.frm textarea:focus{border-color:var(--gold);outline:none}
+.frm textarea{resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12px;font-weight:600;letter-spacing:.06em;padding:9px 15px;
+  border:1px solid var(--line);color:var(--body);cursor:pointer;user-select:none;
+  transition:all .2s;background:var(--card);text-transform:none}
+.chip.on{border-color:var(--gold);background:var(--gold-wash);color:var(--gold)}
+.frmnote{font-size:14px;color:var(--faint);margin:0}
+/* Labels and helper text sitting directly on the dark band need a light tone. */
+.sec-dark .frm label,.sec-dark .frmnote{color:rgba(247,243,238,.74)}
+:root[data-theme="dark"] .sec-dark .frm label,
+:root[data-theme="dark"] .sec-dark .frmnote{color:var(--faint)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .sec-dark .frm label,
+  :root:not([data-theme="light"]) .sec-dark .frmnote{color:var(--faint)}}
+
+/* ---------- find ---------- */
+.find{display:grid;gap:36px;margin-top:34px}
+.hrs{border-top:1px solid var(--line)}
+.hr{display:flex;justify-content:space-between;padding:13px 0;
+  border-bottom:1px solid var(--line-soft);font-size:15.5px;font-variant-numeric:tabular-nums}
+.hr b{color:var(--ink);font-weight:600}
+.hr.shut span{color:var(--faint)}
+.addr{font-size:16px;line-height:1.85;margin:0 0 20px}
+.addr strong{color:var(--ink);font-weight:600}
+.addr a{text-decoration:none;font-weight:600}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:8px;padding:11px 17px;
+  border:1px solid var(--line);background:var(--card);text-decoration:none;
+  font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);
+  transition:border-color .22s,color .22s}
+.soc a:hover{border-color:var(--gold);color:var(--gold)}
+.soc svg{width:15px;height:15px;color:var(--gold)}
+@media(min-width:820px){.find{grid-template-columns:1fr 1fr;gap:56px}}
+
+/* ---------- footer ---------- */
+footer{background:var(--shell);border-top:1px solid var(--line);padding:52px 0 30px;
+  font-size:13.5px;color:var(--faint)}
+.fgrid{display:grid;gap:28px;margin-bottom:34px}
+@media(min-width:760px){.fgrid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{font-family:"Manrope",sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--ink);margin:0 0 14px}
+footer ul{list-style:none;padding:0;margin:0;line-height:2}
+footer a{color:var(--faint);text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--gold)}
+.fbrand{font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--ink);
+  display:block;margin-bottom:8px}
+.fbot{border-top:1px solid var(--line);padding-top:22px;font-size:12px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* ---------- sticky mobile bar ---------- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--card);
+  border-top:1px solid var(--line);padding:9px 12px;display:flex;gap:8px;
+  box-shadow:0 -3px 20px rgba(30,26,23,.1)}
+.bar a{flex:1;padding:14px 6px;text-align:center;font-size:11.5px;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;text-decoration:none;
+  display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.bar svg{width:15px;height:15px}
+.bar .w{background:#25D366;color:#06301A}
+.bar .c{background:var(--gold);color:var(--on-dark)}
+@media(min-width:900px){.bar{display:none}body{padding-bottom:0}}
+
+/* ---------- animation ---------- */
+.rise{opacity:0;transform:translateY(26px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rise.in{opacity:1;transform:none}
+.rise[data-d="1"]{transition-delay:.08s}
+.rise[data-d="2"]{transition-delay:.16s}
+.rise[data-d="3"]{transition-delay:.24s}
+.rise[data-d="4"]{transition-delay:.32s}
+.rise[data-d="5"]{transition-delay:.4s}
+.spin{animation:sp 90s linear infinite;transform-origin:50% 50%}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise{opacity:1;transform:none;transition:none}
+  .spin{animation:none}
+  .btn:hover,.cc:hover,.gt:hover{transform:none}
+  *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+</style>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top">Make It Lovely<small>Southall</small></a>
+    <nav class="nav">
+      <a href="#bridal">Bridal</a>
+      <a href="#services">Services</a>
+      <a href="#brides">Real Brides</a>
+      <a href="#process">The Process</a>
+      <a href="#prices">Prices</a>
+      <a href="#enquire">Enquire</a>
+    </nav>
+    <a class="hcall" href="tel:02085750550">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      020 8575 0550</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <svg class="hero-orn spin" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true">
+    <circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="80"/>
+    <circle cx="100" cy="100" r="52"/><circle cx="100" cy="100" r="26"/>
+    <circle cx="100" cy="100" r="66" stroke-dasharray="1 7"/>
+    <g stroke-linecap="round">
+      <path d="M100 22c-14 24-14 42 0 66 14-24 14-42 0-66z"/>
+      <path d="M100 178c-14-24-14-42 0-66 14 24 14 42 0 66z"/>
+      <path d="M22 100c24-14 42-14 66 0-24 14-42 14-66 0z"/>
+      <path d="M178 100c-24-14-42-14-66 0 24 14 42 14 66 0z"/>
+      <path d="M45 45c22 7 34 19 40 41-22-7-34-19-40-41z"/>
+      <path d="M155 45c-22 7-34 19-40 41 22-7 34-19 40-41z"/>
+      <path d="M45 155c22-7 34-19 40-41-22 7-34 19-40 41z"/>
+      <path d="M155 155c-22-7-34-19-40-41 22 7 34 19 40 41z"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow rise">Ladies only &middot; Established 2019</p>
+    <h1 class="rise" data-d="1">Bridal makeup by <em>Lovely</em></h1>
+    <p class="sub rise" data-d="2">Anand Karaj, Nikkah, Mehndi and reception looks, done properly and without rushing &mdash; from a salon on Lady Margaret Road, not a suitcase.</p>
+    <p class="place rise" data-d="3">Southall &middot; Hayes &middot; Hounslow &middot; Ealing &middot; Greenford</p>
+    <div class="btns rise" data-d="4">
+      <a class="btn b-gold" href="#enquire">Check your date</a>
+      <a class="btn b-line" href="#brides">See real brides</a>
+    </div>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="tgrid">
+      <div class="ti rise"><b>200+</b><span>Reviews across<br>Google &amp; Yell</span></div>
+      <div class="ti rise" data-d="1"><b>6</b><span>Years on Lady<br>Margaret Road</span></div>
+      <div class="ti rise" data-d="2"><b>5am</b><span>Early starts<br>at no surcharge</span></div>
+      <div class="ti rise" data-d="3"><b>£5m</b><span>Public &amp; product<br>liability insured</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="meet">
+      <div class="portrait rise">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+          <circle cx="50" cy="34" r="17"/>
+          <path d="M18 88c0-17 14-28 32-28s32 11 32 28"/>
+          <path d="M33 30c4-9 10-13 17-13s13 4 17 13"/>
+          <path d="M30 40c-3 2-4 6-2 9M70 40c3 2 4 6 2 9"/>
+        </svg>
+        <span>Portrait of Lovely</span>
+      </div>
+      <div>
+        <p class="eyebrow rise">Meet the artist</p>
+        <h2 class="rise" data-d="1">She is named in the reviews, <em>not the salon</em></h2>
+        <div class="rule rise" data-d="1"></div>
+        <p class="lead rise" data-d="2">Read through what people write about Make It Lovely and one thing repeats: they don't thank the salon, they thank Lovely. Brides come back for their sisters' weddings, and their cousins', and bring their mothers.</p>
+        <p class="rise" data-d="3">Lovely Vaid has run the salon on Lady Margaret Road since 2019. It is ladies only, it is small on purpose, and on a wedding morning the room belongs to one bride and her family &mdash; never split between a bride and a walk-in.</p>
+        <span class="sig rise" data-d="4">Lovely</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-dark" id="bridal">
+  <div class="wrap">
+    <p class="eyebrow rise">Weddings</p>
+    <h2 class="rise" data-d="1">Every ceremony, <em>every look</em></h2>
+    <p class="lead rise" data-d="2">A Punjabi or Pakistani wedding is not one day and one face. It is four or five, each with its own mood, and each needing to last from the morning through to the last dance.</p>
+    <div class="cer">
+      <div class="cc rise"><span class="tag">Sikh</span><h3>Anand Karaj</h3>
+        <p>Chunni ceremony and the Anand Karaj itself, with an early start so you reach the Gurdwara unhurried.</p></div>
+      <div class="cc rise" data-d="1"><span class="tag">Muslim</span><h3>Nikkah &amp; Walima</h3>
+        <p>Two distinct looks across the two days, with hijab setting for brides who wear one.</p></div>
+      <div class="cc rise" data-d="2"><span class="tag">Hindu</span><h3>Mehndi &amp; Sangeet</h3>
+        <p>Lighter, colourful and built to survive dancing &mdash; the events where the photographs are candid.</p></div>
+      <div class="cc rise" data-d="3"><span class="tag">All</span><h3>Reception</h3>
+        <p>The evening look, usually bolder than the ceremony, and the one most brides change into on site.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow rise">The salon</p>
+    <h2 class="rise" data-d="1">Bridal, beauty and <em>everything between</em></h2>
+    <div class="rule rise" data-d="1"></div>
+    <p class="lead rise" data-d="2">The bridal work is what we are known for. The rest of the week is threading, colour and facials for women who have been coming here for years.</p>
+    <div class="svc">
+      <div>
+        <p class="scat rise">Bridal &amp; occasion</p>
+        <div class="s1 rise"><div><b>Bridal makeup &amp; hair</b><small>3&ndash;4 hours &middot; trial recommended</small></div><span class="pr">From £350</span></div>
+        <div class="s1 rise"><div><b>Bridal trial</b><small>Hair and makeup together</small></div><span class="pr">From £120</span></div>
+        <div class="s1 rise"><div><b>Bridal party &amp; family</b><small>Booked alongside the bride</small></div><span class="pr">From £65 pp</span></div>
+        <div class="s1 rise"><div><b>Dupatta &amp; chunni setting</b><small>Jewellery, tikka and nath set too</small></div><span class="pr">Included</span></div>
+        <div class="s1 rise"><div><b>Hijab setting</b><small>Bridal and guest</small></div><span class="pr">Ask us</span></div>
+        <div class="s1 rise"><div><b>Party &amp; occasion makeup</b><small>45&ndash;60 minutes</small></div><span class="pr">From £75</span></div>
+      </div>
+      <div>
+        <p class="scat rise">Hair</p>
+        <div class="s1 rise"><div><b>Cut &amp; blow dry</b><small>Short, medium and long</small></div><span class="pr">Ask us</span></div>
+        <div class="s1 rise"><div><b>Full head colour</b><small>1 hr 15 &ndash; 1 hr 30</small></div><span class="pr">Ask us</span></div>
+        <div class="s1 rise"><div><b>Root touch up with cut &amp; blow dry</b><small>2 hrs 15</small></div><span class="pr">Ask us</span></div>
+        <div class="s1 rise"><div><b>Colour &amp; highlights</b><small>Patch test 48 hours before</small></div><span class="pr">Ask us</span></div>
+        <p class="scat rise">Beauty</p>
+        <div class="s1 rise"><div><b>Eyebrow threading</b><small>Also waxing, 10 minutes</small></div><span class="pr">Ask us</span></div>
+        <div class="s1 rise"><div><b>Waxing</b><small>Face and body</small></div><span class="pr">Ask us</span></div>
+        <div class="s1 rise"><div><b>Facials &amp; microdermabrasion</b><small>Patch test for some treatments</small></div><span class="pr">Ask us</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt" id="brides">
+  <div class="wrap">
+    <p class="eyebrow rise">Real brides</p>
+    <h2 class="rise" data-d="1">Not styled shoots &mdash; <em>actual mornings</em></h2>
+    <div class="rule rise" data-d="1"></div>
+    <p class="lead rise" data-d="2">Every face here was done in this salon, on a real wedding day, across every skin tone that walks through the door.</p>
+    <div class="gal">
+      <div class="gt rise"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="50" cy="50" r="32"/><circle cx="50" cy="50" r="19"/><path d="M50 14c-8 14-8 26 0 36 8-10 8-22 0-36z"/><path d="M50 86c-8-14-8-26 0-36 8 10 8 22 0 36z"/></svg><span>Anand Karaj</span></div>
+      <div class="gt rise" data-d="1"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M50 86C28 68 20 54 20 42a18 18 0 0130-14 18 18 0 0130 14c0 12-8 26-30 44z"/><circle cx="50" cy="42" r="10"/></svg><span>Nikkah</span></div>
+      <div class="gt rise" data-d="2"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="50" cy="50" r="34" stroke-dasharray="3 6"/><path d="M50 20c-10 15-10 29 0 42 10-13 10-27 0-42z"/><path d="M32 62c13-4 23 2 28 13-14 3-24-3-28-13z"/><path d="M68 62c-13-4-23 2-28 13 14 3 24-3 28-13z"/></svg><span>Mehndi</span></div>
+      <div class="gt rise" data-d="3"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M22 74c14-30 32-46 58-52"/><path d="M30 78c8-20 20-32 40-40"/><circle cx="36" cy="64" r="3.5"/><circle cx="50" cy="50" r="3.5"/><circle cx="64" cy="38" r="3.5"/></svg><span>Reception</span></div>
+      <div class="gt rise"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 54c14-16 50-16 64 0-14 16-50 16-64 0z"/><circle cx="50" cy="54" r="10"/><path d="M26 36c10-6 38-6 48 0"/></svg><span>Bridal eyes</span></div>
+      <div class="gt rise" data-d="1"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="50" cy="50" r="12"/><path d="M50 38V16M50 62v22M38 50H16M62 50h22M59 41l16-16M41 59L25 75M59 59l16 16M41 41L25 25"/></svg><span>Hair up</span></div>
+      <div class="gt rise" data-d="2"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M30 20c0 20 8 30 20 34 12-4 20-14 20-34"/><path d="M28 84c4-18 12-28 22-30 10 2 18 12 22 30"/><circle cx="50" cy="54" r="5"/></svg><span>Dupatta set</span></div>
+      <div class="gt rise" data-d="3"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="50" cy="50" r="30"/><path d="M50 20v60M20 50h60"/><circle cx="50" cy="50" r="10"/></svg><span>Bridal party</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <p class="eyebrow rise">How it works</p>
+    <h2 class="rise" data-d="1">From enquiry to <em>the morning itself</em></h2>
+    <div class="rule rise" data-d="1"></div>
+    <p class="lead rise" data-d="2">Most of what goes wrong on a wedding morning was decided months earlier. This is how we avoid it.</p>
+    <div class="proc">
+      <div class="pstep rise"><span class="pnum">01</span><div>
+        <h3>Send your date</h3>
+        <p>Tell us the date and which events you need covered. We come back the same day with availability and a price for the whole wedding, not just the one morning.</p></div></div>
+      <div class="pstep rise" data-d="1"><span class="pnum">02</span><div>
+        <h3>Book the trial</h3>
+        <p>Usually three to six months before. Bring photographs of your outfit, your jewellery and any looks you have saved. We work out the look together and photograph it in daylight so there are no surprises.</p></div></div>
+      <div class="pstep rise" data-d="2"><span class="pnum">03</span><div>
+        <h3>Agree the timeline</h3>
+        <p>We write out the morning backwards from the time you need to leave &mdash; who sits when, how long each face takes, and when the dupatta goes on. You get it in writing.</p></div></div>
+      <div class="pstep rise" data-d="3"><span class="pnum">04</span><div>
+        <h3>The wedding morning</h3>
+        <p>Early starts are normal here &mdash; 5am if the Gurdwara needs you at eight. The salon opens for you alone, and the schedule is the one we agreed.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <p class="eyebrow rise">Why brides choose us</p>
+    <h2 class="rise" data-d="1">The things nobody else <em>puts in writing</em></h2>
+    <div class="why">
+      <div class="wc rise"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <h3>Early starts, no surcharge</h3>
+        <p>A 7am Anand Karaj means a 4 or 5am start. We do it regularly and we do not charge extra for it.</p></div>
+      <div class="wc rise" data-d="1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l8 4v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Fully insured</h3>
+        <p>£5m public and product liability. Certificate sent to your venue on request &mdash; most hotels now ask.</p></div>
+      <div class="wc rise" data-d="2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.4 2.7-5.6 6-5.6s6 2.2 6 5.6M16 14.6c2.8.2 5 2.3 5 5.4"/></svg>
+        <h3>Ladies only, always</h3>
+        <p>No men in the salon at any time. For a lot of our brides and their families this is the reason they came.</p></div>
+      <div class="wc rise"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 21V10l9-7 9 7v11"/><path d="M9 21v-7h6v7"/></svg>
+        <h3>A salon, not a suitcase</h3>
+        <p>Proper lighting, proper mirrors, hot water and somewhere for your family to sit. We travel too, but the salon is better.</p></div>
+      <div class="wc rise" data-d="1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+        <h3>Confirmed in writing</h3>
+        <p>Every booking gets a text the same day and a reminder the day before. Nobody arrives to a closed door.</p></div>
+      <div class="wc rise" data-d="2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v13H8l-4 3z"/><path d="M8 10h8M8 13.5h5"/></svg>
+        <h3>WhatsApp, not voicemail</h3>
+        <p>The phone is often busy with a client. WhatsApp reaches us either way, and we answer the same day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <p class="eyebrow rise">Prices</p>
+    <h2 class="rise" data-d="1">What it costs, <em>before you ask</em></h2>
+    <div class="rule rise" data-d="1"></div>
+    <p class="lead rise" data-d="2">Asian weddings are three to five events, so a single price never tells the truth. These are starting points &mdash; send your dates and we will price the whole wedding in one go.</p>
+    <div class="pk">
+      <div class="pc rise">
+        <h3>Single event</h3>
+        <p class="from"><sup>from</sup>350</p>
+        <p class="per">Per ceremony</p>
+        <ul><li>Makeup and hair together</li><li>Three to four hours</li><li>Dupatta, chunni or hijab set</li><li>Jewellery and tikka set</li><li>Touch-up kit to take with you</li></ul>
+        <a class="btn b-line" href="#enquire">Check my date</a>
+      </div>
+      <div class="pc rise" data-d="1">
+        <h3>The full wedding</h3>
+        <p class="from"><sup>from</sup>1,200</p>
+        <p class="per">Three or more events</p>
+        <ul><li>Mehndi, ceremony and reception</li><li>Trial included</li><li>One timeline across all events</li><li>Priority on early starts</li><li>Bridal party priced with you</li></ul>
+        <a class="btn b-gold" href="#enquire">Price my wedding</a>
+      </div>
+      <div class="pc rise" data-d="2">
+        <h3>Party &amp; guests</h3>
+        <p class="from"><sup>from</sup>65</p>
+        <p class="per">Per person</p>
+        <ul><li>Bridal party and family</li><li>Booked alongside the bride</li><li>45 to 60 minutes each</li><li>Occasion makeup from £75</li><li>Hair styling added on</li></ul>
+        <a class="btn b-line" href="#enquire">Enquire</a>
+      </div>
+    </div>
+    <p class="pnote">Trials from £120 and come off the final balance. Travel within ten miles of Southall is included; beyond that we charge mileage, and ULEZ or congestion charge where it applies. A 30% deposit holds your date and the balance is due four weeks before.</p>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <p class="eyebrow rise">In their words</p>
+    <h2 class="rise" data-d="1">What brides <em>actually said</em></h2>
+    <div class="revs">
+      <div class="rv rise">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p>"I can't thank you enough for the amazing makeup you did for my wedding. You understood my style perfectly and made me feel so confident and special. Everyone complimented the look!"</p>
+        <cite>Manjot Kaur &middot; Google</cite>
+      </div>
+      <div class="rv rise" data-d="1">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p>"Best place to get your makeup done. They always try to fit you in. The hair is always beautiful, blow dry or curls. Lovely makes you look so beautiful on your party day."</p>
+        <cite>Pallavi K. &middot; Yell</cite>
+      </div>
+      <div class="rv rise" data-d="2">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p>"My sisters and mum had our hair done across 2 events. They were amazing &mdash; great hairstylists, great ideas and such a friendly environment. Thank you!!"</p>
+        <cite>Janki Jaichand &middot; Google</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="narrow">
+    <p class="eyebrow rise">Questions</p>
+    <h2 class="rise" data-d="1">Things brides <em>always ask</em></h2>
+    <div class="faq">
+      <details class="rise"><summary>How far ahead should I book?</summary>
+        <p>Six to twelve months for a wedding, and earlier if your date falls in May or June, which are the busiest months in the calendar. Trials happen three to six months before the day.</p></details>
+      <details class="rise"><summary>Do you do trials, and what happens at one?</summary>
+        <p>Yes, and we strongly recommend it. Allow two to three hours. Bring photographs of your outfit, your jewellery, and any looks you have saved. We photograph the finished trial in daylight so you can see how it will actually read in your wedding photographs. The trial fee comes off your final balance.</p></details>
+      <details class="rise"><summary>How early can you start?</summary>
+        <p>As early as you need. Four and five o'clock starts are normal for a morning Anand Karaj and we do not charge extra for them. Tell us the time you must leave and we will work backwards from it.</p></details>
+      <details class="rise"><summary>Will you match my skin tone properly?</summary>
+        <p>We carry a full shade range across warm, golden, olive and deep tones, and we shade-match in daylight rather than under salon bulbs. Foundation is tested on the jaw and neck, not the back of the hand. If you have had a bad match before, bring the photograph and tell us what went wrong.</p></details>
+      <details class="rise"><summary>How many people can you do on the morning?</summary>
+        <p>The bride takes three to four hours including hair and dupatta setting. Each additional person is around forty-five minutes to an hour. For a large bridal party we bring a second artist so the schedule holds.</p></details>
+      <details class="rise"><summary>Do you travel to venues and hotels?</summary>
+        <p>Yes. The first ten miles from Southall are included; beyond that we charge mileage, plus ULEZ or congestion charge where it applies. Most brides prefer the salon &mdash; the lighting is better and there is room for the family.</p></details>
+      <details class="rise"><summary>Will the makeup last all day?</summary>
+        <p>It is built to. Long-wear base, set properly, and you leave with a small touch-up kit for the lip and the under-eye. Tell us if you cry easily and we will plan for it.</p></details>
+      <details class="rise"><summary>I wear a hijab. Can you work with that?</summary>
+        <p>Yes. We do bridal and guest hijab setting, and we plan the makeup around how the hijab will sit and where it will frame your face.</p></details>
+      <details class="rise"><summary>What if I need to cancel or move the date?</summary>
+        <p>The deposit holds your date and is non-refundable, but if you move the wedding we will move the booking to the new date wherever we are free. Tell us as early as you can.</p></details>
+      <details class="rise"><summary>Are men ever in the salon?</summary>
+        <p>No. It is a ladies-only salon at all times, on wedding mornings and every other day.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec-dark" id="enquire">
+  <div class="narrow">
+    <p class="eyebrow rise">Enquiries</p>
+    <h2 class="rise" data-d="1">Tell us your date</h2>
+    <p class="lead rise" data-d="2">We reply the same day with availability and a price for the whole wedding. Nothing is held until we confirm it in writing.</p>
+    <form class="frm rise" data-d="3" onsubmit="return false">
+      <div class="frow">
+        <label>Your name<input type="text" placeholder="Full name" autocomplete="name"></label>
+        <label>Phone or WhatsApp<input type="tel" placeholder="07…" autocomplete="tel"></label>
+      </div>
+      <div class="frow">
+        <label>Wedding date<input type="text" placeholder="e.g. 14 June 2027"></label>
+        <label>Ready by<input type="text" placeholder="e.g. 7:30am"></label>
+      </div>
+      <label>Which events<span class="chips" id="chips">
+        <span class="chip" tabindex="0" role="button">Mehndi</span>
+        <span class="chip" tabindex="0" role="button">Sangeet</span>
+        <span class="chip" tabindex="0" role="button">Anand Karaj</span>
+        <span class="chip" tabindex="0" role="button">Nikkah</span>
+        <span class="chip" tabindex="0" role="button">Registry</span>
+        <span class="chip" tabindex="0" role="button">Reception</span>
+        <span class="chip" tabindex="0" role="button">Walima</span>
+      </span></label>
+      <div class="frow">
+        <label>Venue or getting-ready address<input type="text" placeholder="Or 'at the salon'"></label>
+        <label>How many in the party<select>
+          <option>Just me</option><option>2 – 3 of us</option><option>4 – 6 of us</option>
+          <option>7 or more</option></select></label>
+      </div>
+      <label>Anything else<textarea rows="3" placeholder="Your outfit colours, looks you like, anything you're worried about…"></textarea></label>
+      <button class="btn b-gold" type="submit" style="justify-self:start">Send enquiry</button>
+      <p class="frmnote">Prefer to message? WhatsApp <a href="tel:07469899887" style="color:inherit;text-decoration:underline">07469 899887</a> &mdash; usually the fastest way to reach us.</p>
+    </form>
+  </div>
+</section>
+
+<section id="find">
+  <div class="wrap">
+    <p class="eyebrow rise">Find us</p>
+    <h2 class="rise" data-d="1">Lady Margaret Road, <em>Southall</em></h2>
+    <div class="find">
+      <div class="rise" data-d="2">
+        <p class="addr"><strong>Make It Lovely Hair &amp; Beauty</strong><br>
+          492 Lady Margaret Road<br>Southall, London UB1 2NP<br><br>
+          <a href="tel:02085750550">020 8575 0550</a><br>
+          <a href="tel:07469899887">07469 899887</a> &mdash; WhatsApp</p>
+        <div class="soc">
+          <a href="https://www.instagram.com/makeitlovelyhairandbeauty/">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            Instagram</a>
+          <a href="https://www.facebook.com/lovelyvaid1224/">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3h-3a4 4 0 00-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 011-1h2z"/></svg>
+            Facebook</a>
+        </div>
+      </div>
+      <div class="rise" data-d="3">
+        <div class="hrs">
+          <div class="hr"><b>Monday</b><span>10:00 &ndash; 18:00</span></div>
+          <div class="hr shut"><b>Tuesday</b><span>Closed</span></div>
+          <div class="hr"><b>Wednesday</b><span>10:00 &ndash; 19:00</span></div>
+          <div class="hr"><b>Thursday</b><span>10:00 &ndash; 19:00</span></div>
+          <div class="hr"><b>Friday</b><span>10:00 &ndash; 19:00</span></div>
+          <div class="hr"><b>Saturday</b><span>10:00 &ndash; 19:00</span></div>
+          <div class="hr"><b>Sunday</b><span>10:00 &ndash; 17:00</span></div>
+        </div>
+        <p style="margin-top:18px;font-size:14.5px;color:var(--faint)">Wedding mornings start outside these hours by arrangement, from 4am.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <span class="fbrand">Make It Lovely</span>
+        Asian bridal hair and makeup from a ladies-only salon in Southall, West London. Serving Southall, Hayes, Hounslow, Ealing, Greenford, Northolt, Hanwell, Wembley, Harrow, Uxbridge and Heathrow hotels.
+      </div>
+      <div>
+        <h4>Bridal</h4>
+        <ul>
+          <li><a href="#bridal">Anand Karaj</a></li>
+          <li><a href="#bridal">Nikkah &amp; Walima</a></li>
+          <li><a href="#bridal">Mehndi &amp; Sangeet</a></li>
+          <li><a href="#prices">Prices</a></li>
+          <li><a href="#process">The process</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Salon</h4>
+        <ul>
+          <li><a href="#services">Hair &amp; colour</a></li>
+          <li><a href="#services">Threading &amp; waxing</a></li>
+          <li><a href="#services">Facials</a></li>
+          <li><a href="#faq">Questions</a></li>
+          <li><a href="#enquire">Enquire</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>MakeItLovely Hair &amp; Beauty Ltd &middot; Company 12254625</span>
+      <span>Fully insured &middot; £5m public and product liability</span>
+    </div>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="w" href="tel:07469899887">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.7 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.8 14.1c-.2.7-1.2 1.3-1.7 1.3-.5.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 2c.1.2.1.3 0 .5l-.3.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.2 1.5 1.9 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 .9c.2.1.4.2.4.3.1.2.1.7-.1 1.4z"/></svg>
+    WhatsApp</a>
+  <a class="c" href="tel:02085750550">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+    Call salon</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":["BeautySalon","HairSalon"],
+  "@id":"#salon",
+  "name":"Make It Lovely Hair & Beauty",
+  "description":"Asian bridal hair and makeup from a ladies-only salon in Southall, West London.",
+  "founder":{"@type":"Person","name":"Lovely Vaid"},
+  "address":{"@type":"PostalAddress","streetAddress":"492 Lady Margaret Road",
+    "addressLocality":"Southall","addressRegion":"London","postalCode":"UB1 2NP","addressCountry":"GB"},
+  "telephone":"+442085750550",
+  "priceRange":"££",
+  "currenciesAccepted":"GBP",
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"10:00:00","closes":"18:00:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday","Saturday"],"opens":"10:00:00","closes":"19:00:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00:00","closes":"17:00:00"}],
+  "areaServed":[{"@type":"City","name":"Southall"},{"@type":"City","name":"Hayes"},
+    {"@type":"City","name":"Hounslow"},{"@type":"City","name":"Ealing"},
+    {"@type":"City","name":"Greenford"},{"@type":"City","name":"Northolt"}],
+  "sameAs":["https://www.instagram.com/makeitlovelyhairandbeauty/",
+    "https://www.facebook.com/lovelyvaid1224/"],
+  "hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[
+    {"@type":"OfferCatalog","name":"Bridal","itemListElement":[
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Asian Bridal Makeup and Hair"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Bridal Makeup Trial"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Bridal Party Makeup"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Hijab and Dupatta Setting"}}]},
+    {"@type":"OfferCatalog","name":"Beauty","itemListElement":[
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Eyebrow Threading"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Waxing"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Facials"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Microdermabrasion"}}]}]}
+}
+</script>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var els = document.querySelectorAll(".rise");
+  if(reduce || !("IntersectionObserver" in window)){
+    els.forEach(function(e){e.classList.add("in")});
+  } else {
+    var io = new IntersectionObserver(function(rows){
+      rows.forEach(function(r){
+        if(r.isIntersecting){ r.target.classList.add("in"); io.unobserve(r.target); }
+      });
+    },{rootMargin:"0px 0px -8% 0px",threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+  }
+  var hdr = document.getElementById("hdr");
+  var onScroll = function(){
+    if(window.scrollY > 12) hdr.classList.add("stuck"); else hdr.classList.remove("stuck");
+  };
+  onScroll(); window.addEventListener("scroll", onScroll, {passive:true});
+  var chips = document.getElementById("chips");
+  if(chips){
+    var toggle = function(t){ if(t.classList.contains("chip")) t.classList.toggle("on"); };
+    chips.addEventListener("click", function(e){ toggle(e.target); });
+    chips.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){ e.preventDefault(); toggle(e.target); }
+    });
+  }
+})();
+</script>
